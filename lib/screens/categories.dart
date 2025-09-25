@@ -2,14 +2,14 @@ import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 
 @RoutePage()
-class Categories extends StatefulWidget {
-  const Categories({super.key});
+class CategoriesPage extends StatefulWidget {
+  const CategoriesPage({super.key});
 
   @override
-  State<Categories> createState() => _CategoriesState();
+  State<CategoriesPage> createState() => _CategoriesPageState();
 }
 
-class _CategoriesState extends State<Categories> {
+class _CategoriesPageState extends State<CategoriesPage> {
   List<String> categories = [
     'Technology',
     'Science',
@@ -26,7 +26,7 @@ class _CategoriesState extends State<Categories> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Categories")),
+      appBar: AppBar(title: const Text("CategoriesPage")),
       body: Column(
         children: [
           // 🔹 Search Bar

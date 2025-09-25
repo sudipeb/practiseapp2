@@ -11,17 +11,17 @@
 part of 'app_router.dart';
 
 /// generated route for
-/// [Categories]
-class Categories extends PageRouteInfo<void> {
-  const Categories({List<PageRouteInfo>? children})
-    : super(Categories.name, initialChildren: children);
+/// [CategoriesPage]
+class CategoriesRoute extends PageRouteInfo<void> {
+  const CategoriesRoute({List<PageRouteInfo>? children})
+    : super(CategoriesRoute.name, initialChildren: children);
 
-  static const String name = 'Categories';
+  static const String name = 'CategoriesRoute';
 
   static PageInfo page = PageInfo(
     name,
     builder: (data) {
-      return const Categories();
+      return const CategoriesPage();
     },
   );
 }
@@ -38,6 +38,22 @@ class TransitionRoute extends PageRouteInfo<void> {
     name,
     builder: (data) {
       return const TransitionPage();
+    },
+  );
+}
+
+/// generated route for
+/// [ViewCrouselPage]
+class ViewCrouselRoute extends PageRouteInfo<void> {
+  const ViewCrouselRoute({List<PageRouteInfo>? children})
+    : super(ViewCrouselRoute.name, initialChildren: children);
+
+  static const String name = 'ViewCrouselRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const ViewCrouselPage();
     },
   );
 }

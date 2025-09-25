@@ -1,15 +1,16 @@
 
+import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 
-
-class ViewCrousel extends StatefulWidget {
-  const ViewCrousel({super.key});
+@RoutePage()
+class ViewCrouselPage extends StatefulWidget {
+  const ViewCrouselPage({super.key});
 
   @override
-  State<ViewCrousel> createState() => _ViewCrouselState();
+  State<ViewCrouselPage> createState() => _ViewCrouselPageState();
 }
 
-class _ViewCrouselState extends State<ViewCrousel> {
+class _ViewCrouselPageState extends State<ViewCrouselPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -28,7 +29,6 @@ class _ViewCrouselState extends State<ViewCrousel> {
     );
   }
 }
-
 
 enum CrouselImageType{
   image1('assets/images/maltese-potrait.jpg', 'Dog Image', 'This is an Dog Image'),

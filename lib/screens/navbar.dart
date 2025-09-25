@@ -24,8 +24,8 @@ class _TransitionPageState extends State<TransitionPage> {
     });
   }
   static const List<Widget> _widgetOptions =< Widget>[
-    ViewCrousel(),
-    Categories(),
+    ViewCrouselPage(),
+    CategoriesPage(),
     Text(
       'Search',
       style: optionStyle,
