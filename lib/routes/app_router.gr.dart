@@ -27,6 +27,38 @@ class CategoriesRoute extends PageRouteInfo<void> {
 }
 
 /// generated route for
+/// [CustomRatingBarPage]
+class CustomRatingBarRoute extends PageRouteInfo<void> {
+  const CustomRatingBarRoute({List<PageRouteInfo>? children})
+    : super(CustomRatingBarRoute.name, initialChildren: children);
+
+  static const String name = 'CustomRatingBarRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const CustomRatingBarPage();
+    },
+  );
+}
+
+/// generated route for
+/// [OnRefreshIndicatorPage]
+class OnRefreshIndicatorRoute extends PageRouteInfo<void> {
+  const OnRefreshIndicatorRoute({List<PageRouteInfo>? children})
+    : super(OnRefreshIndicatorRoute.name, initialChildren: children);
+
+  static const String name = 'OnRefreshIndicatorRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const OnRefreshIndicatorPage();
+    },
+  );
+}
+
+/// generated route for
 /// [TransitionPage]
 class TransitionRoute extends PageRouteInfo<void> {
   const TransitionRoute({List<PageRouteInfo>? children})

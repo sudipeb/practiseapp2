@@ -2,6 +2,8 @@ import 'package:auto_route/annotations.dart';
 import 'package:flutter/material.dart';
 import 'package:practiseapp2/screens/categories.dart';
 import 'package:practiseapp2/screens/navbarcrousel.dart';
+import 'package:practiseapp2/screens/rating_bar.dart';
+import 'package:practiseapp2/screens/refresh.dart';
 
 @RoutePage()
 
@@ -14,9 +16,6 @@ class TransitionPage extends StatefulWidget {
 
 class _TransitionPageState extends State<TransitionPage> {
   int _selectedIndex = 0; // defaults to the first item
-  // the text style for the optiond that we have set
-  static const TextStyle optionStyle =
-      TextStyle(fontSize: 30, fontWeight: FontWeight.bold);
       // function to handle the tap on the bottom navigation bar items
   void _onItemTapped(int index) {
     setState(() {
@@ -26,14 +25,8 @@ class _TransitionPageState extends State<TransitionPage> {
   static const List<Widget> _widgetOptions =< Widget>[
     ViewCrouselPage(),
     CategoriesPage(),
-    Text(
-      'Search',
-      style: optionStyle,
-    ),
-    Text(
-      'Profile',
-      style: optionStyle,
-    ),
+    OnRefreshIndicatorPage(),
+    CustomRatingBarPage(),
   ];
   @override
   Widget build(BuildContext context) {

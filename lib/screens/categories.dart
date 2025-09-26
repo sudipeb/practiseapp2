@@ -10,6 +10,7 @@ class CategoriesPage extends StatefulWidget {
 }
 
 class _CategoriesPageState extends State<CategoriesPage> {
+  //direct list of the categories of the options
   List<String> categories = [
     'Technology',
     'Science',
@@ -26,22 +27,26 @@ class _CategoriesPageState extends State<CategoriesPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      // this categories cant override the original   
       appBar: AppBar(title: const Text("CategoriesPage")),
       body: Column(
         children: [
           // 🔹 Search Bar
           Padding(
             padding: const EdgeInsets.all(8.0),
+            // we first created the searchanchor bar which in built builds the search box and advantage of the search anchor bar is that 
+            //we can filter the elements
             child: SearchAnchor.bar(
               barHintText: "Search for Hobby",
               suggestionsBuilder: (context, controller) {
                 final query = controller.text.toLowerCase();
-
+                // takes the query text to filter the elements from categories and return to the list
                 final filtered = categories
                     .where((item) => item.toLowerCase().contains(query))
                     .toList();
-
+                  //returns the list from the searched bar
                 return List.generate(filtered.length, (index) {
+                  // returns the list tile to show the content
                   return ListTile(
                     title: Text(filtered[index]),
                     onTap: () {
